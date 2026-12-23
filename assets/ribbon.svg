@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 92">
+<defs>
+  <g id="tail">
+    <path fill="#ce2431" d="M68 31 0 47 24 62 13 90 92 69Z"/>
+    <path fill="#8f1821" d="M53 63 92 69 88 49Z"/>
+    <path stroke="#ffbe8e" stroke-width="1" fill="none" d="M57 38 10 49 30 61 21 83 77 68"/>
+  </g>
+</defs>
+<use xlink:href="#tail"/><use xlink:href="#tail" transform="translate(440 0) scale(-1 1)"/>
+<path fill="#e9353e" d="M45 19Q220-17 395 19L387 63Q220 30 53 63Z"/>
+<path fill="none" stroke="#ffbd91" stroke-width="1.1" d="M46 24Q220-12 394 24M52 58Q220 25 388 58"/>
+</svg>
